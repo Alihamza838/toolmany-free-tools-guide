@@ -1,30 +1,51 @@
-Date,Website,URL,Status,Login
-2026-12-25,Blogger,https://toolmanytoolsguide.blogspot.com/2026/12/temporary-email-pdf-tools-and-qr-codes.html,Live,toolmanycontact@gmail.com
-2026-12-25,DEV.to,https://dev.to/ali_hamza_58/testing-sign-up-flows-without-polluting-your-inbox-a-temp-email-workflow-for-developers-3d9f,Live,Ali Hamza
-2026-12-25,Telegraph,https://telegra.ph/Before-You-Upload-That-File-12-24,Live,No login
-2026-12-25,GitHub Gist,https://gist.github.com/Alihamza838/1351b047b8d2202dc8b16bb32ea6b319,Live,Alihamza838
-2026-12-25,Google Sites,https://sites.google.com/view/toolmanyfreetoolsguide/home,Live,toolmanycontact@gmail.com
-2026-12-25,Rentry,https://rentry.co/toolmany-temp-mail-pdf-qr-guide,Live,No login
-2026-12-25,GitHub Repo,https://github.com/Alihamza838/toolmany-free-tools-guide,Live,Alihamza838
-2026-12-25,JustPaste,https://justpaste.it/jfgg5,Live,No login
-2026-12-25,notes.io,https://notes.io/eHegH,Live,No login
-2026-12-25,BetaList,https://betalist.com/submissions/213570/wizard/review,Pending,toolmanycontact@gmail.com
-2026-12-25,StartupBase,https://startupbase.io/submissions/toolmany/launch,Pending,toolmanycontact@gmail.com
-2026-12-25,About.me,-,Pending,toolmanycontact@gmail.com
-2026-12-25,Toolify,-,Skipped paid,toolmanycontact@gmail.com
-2026-12-25,Wellfound,-,Skipped password,toolmanycontact@gmail.com
-2026-12-25,G2,-,Skipped card,toolmanycontact@gmail.com
-2026-12-25,Pinterest,-,Skipped wrong account,toolmanycontact@gmail.com
-2026-12-25,Gravatar,-,Skipped card,toolmanycontact@gmail.com
-2026-12-25,Flipboard,-,Skipped phone,toolmanycontact@gmail.com
-2026-12-25,WordPress,-,Skipped phone,toolmanycontact@gmail.com
-2026-12-25,Tumblr,-,Skipped phone,toolmanycontact@gmail.com
-2026-12-25,Medium,-,Skipped error,akhamza386
-2026-12-25,Substack,-,Skipped error,toolmanycontact@gmail.com
-2026-12-25,Write.as,-,Skipped IP ban,No login
-2026-12-25,Linktree,-,Skipped card,toolmanycontact@gmail.com
-2026-12-25,Vocal,-,Skipped card,toolmanycontact@gmail.com
-2026-12-25,SaaSHub,-,Skipped no Google,toolmanycontact@gmail.com
-2026-12-25,Pastebin,-,Skipped bot,No login
-2026-12-25,dpaste,-,Skipped bot,No login
-2026-12-25,txt.fyi,-,Submitted no URL,No login
+Date,Website,Title,URL,Target,Links Added,Login Email,Status,Notes
+2026-12-25,Quora,When is a temporary email useful,https://www.quora.com/profile/Contact-Toolmany/When-is-a-temporary-email-actually-useful-and-when-is-it-a-bad-idea-A-temp-inbox-makes-sense-for-one-off-downloads,ToolMany,main+temp+tools,toolmanycontact@gmail.com,Live,Unique post
+2026-12-25,Hashnode,Building a Temporary Email Tool,https://toolmany.hashnode.dev/building-a-temporary-email-tool-people-can-trust-for-disposable-tasks,ToolMany+Toolora,main+temp+pdf+qr,toolmanycontact@gmail.com,Live,Unique article
+2026-12-25,Crunchbase,ToolMany company profile,https://www.crunchbase.com/organization/toolmany,All three,main+temp+pdf+qr,toolmanycontact@gmail.com,Live,Free profile
+2026-12-25,Peerlist,Ali Hamza profile,https://peerlist.io/toolmany,ToolMany+Stylica,main+temp+pdf+qr,toolmanycontact@gmail.com,Live,Product draft needs images
+2026-12-25,Indie Hackers,ToolMany profile,https://www.indiehackers.com/toolmany,ToolMany,main,toolmanycontact@gmail.com,Live,Post blocked redirect loop
+2026-12-25,Product Hunt,ToolMany launch,https://www.producthunt.com/products/toolmany/toolmany,ToolMany,main+temp+tools,toolmanycontact@gmail.com,Scheduled,2026-12-26 12:01 AM PST
+2026-12-25,Blogger,Temp Email PDF QR Guide,https://toolmanytoolsguide.blogspot.com/2026/12/temporary-email-pdf-tools-and-qr-codes.html,All three,main+temp+pdf+qr+30+,toolmanycontact@gmail.com,Live,Unique
+2026-12-25,DEV.to,Temp Email Workflow,https://dev.to/ali_hamza_58/testing-sign-up-flows-without-polluting-your-inbox-a-temp-email-workflow-for-developers-3d9f,All three,main+temp+pdf+qr+30+,Ali Hamza,Live,Unique
+2026-12-25,Telegraph,Before You Upload That File,https://telegra.ph/Before-You-Upload-That-File-12-24,All three,main+temp+pdf+qr+30+,No login,Live,Unique
+2026-12-25,GitHub Gist,Developer checklist,https://gist.github.com/Alihamza838/1351b047b8d2202dc8b16bb32ea6b319,All three,main+temp+pdf+qr+30+,Alihamza838,Live,Public gist
+2026-12-25,Google Sites,Free Tools Guide,https://sites.google.com/view/toolmanyfreetoolsguide/home,All three,main+temp+pdf+qr+30+,toolmanycontact@gmail.com,Live,Unique
+2026-12-25,Rentry,Two-Minute File Problem,https://rentry.co/toolmany-temp-mail-pdf-qr-guide,All three,main+temp+pdf+qr+30+,No login,Live,Unique
+2026-12-25,GitHub Repo,Free Tools Guide,https://github.com/Alihamza838/toolmany-free-tools-guide,All three,main+temp+pdf+qr+30+,Alihamza838,Live,README
+2026-12-25,JustPaste,Five Small Browser Tools,https://justpaste.it/jfgg5,All three,main+temp+pdf+qr+30+,No login,Live,Unlisted
+2026-12-25,notes.io,Keeping Your Real Inbox Clean,https://notes.io/eHegH,All three,main+temp+pdf+qr+30+,No login,Live,Unique
+2026-12-25,AlternativeTo,ToolMany and Toolora listings,-,ToolMany+Toolora,main+temp,toolmanycontact@gmail.com,Pending,In review not live
+2026-12-25,BetaList,ToolMany,https://betalist.com/submissions/213570/wizard/review,All three,main+temp+pdf+qr+30+,toolmanycontact@gmail.com,Pending,Needs custom icon
+2026-12-25,StartupBase,ToolMany,https://startupbase.io/submissions/toolmany/launch,All three,main+temp+pdf+qr+30+,toolmanycontact@gmail.com,Pending,Free queue locked
+2026-12-25,About.me,Ali Hamza profile,-,All three,main,toolmanycontact@gmail.com,Pending,Photo required
+2026-12-25,HackerNoon,The 20 KB Photo Problem,-,ToolMany+Toolora,main+temp+pdf+qr,toolmanycontact@gmail.com,Draft,Featured image blocked
+2026-12-25,PitchWall,Toolora,https://pitchwall.co/product/toolora-free-in-browser-zero-upload-privacy-tool,Toolora,main+tools,toolmanycontact@gmail.com,Draft,Image required
+2026-12-25,DevHunt,ToolMany,-,ToolMany,main+tools,toolmanycontact@gmail.com,Draft,Screenshot required
+2026-12-25,Launching Next,Stylica,-,Stylica,main,toolmanycontact@gmail.com,Submitted,No confirmation shown
+2026-12-25,GirlBox.pk,How to Buy Pakistani Lawn Online,-,Stylica,main,toolmanycontact@gmail.com,Submitted,Pitch emailed awaiting reply
+2026-12-25,txt.fyi,The Inbox You Only Need for Ten Minutes,-,All three,main+temp+pdf+qr+30+,No login,Submitted,No URL given
+2026-12-25,TinyLaunch,Toolora,-,Toolora,main,toolmanycontact@gmail.com,Rejected,Temp email not allowed
+2026-12-25,Tiny Startups,Stylica,-,Stylica,main,toolmanycontact@gmail.com,Skipped,Paid 69 GBP
+2026-12-25,Toolify,ToolMany,-,ToolMany,main,toolmanycontact@gmail.com,Skipped,Paid 99 USD
+2026-12-25,Uneed,-,-,ToolMany,-,toolmanycontact@gmail.com,Skipped,Phone approval
+2026-12-25,Fazier,-,-,ToolMany,-,toolmanycontact@gmail.com,Skipped,Phone approval
+2026-12-25,WordPress,-,-,ToolMany,-,toolmanycontact@gmail.com,Skipped,Phone approval
+2026-12-25,Tumblr,-,-,ToolMany,-,toolmanycontact@gmail.com,Skipped,Phone approval
+2026-12-25,Flipboard,-,-,ToolMany,-,toolmanycontact@gmail.com,Skipped,Phone approval
+2026-12-25,Wellfound,-,-,ToolMany,-,toolmanycontact@gmail.com,Skipped,Password required
+2026-12-25,Pinterest,-,-,All three,-,toolmanycontact@gmail.com,Skipped,Wrong Google account only
+2026-12-25,Linktree,-,-,All three,-,toolmanycontact@gmail.com,Skipped,Login card
+2026-12-25,Vocal,-,-,ToolMany,-,toolmanycontact@gmail.com,Skipped,Login card
+2026-12-25,Gravatar,-,-,All three,-,toolmanycontact@gmail.com,Skipped,Login card
+2026-12-25,G2,-,-,ToolMany,-,toolmanycontact@gmail.com,Skipped,Login card for listing
+2026-12-25,SaaSHub,-,-,ToolMany,-,toolmanycontact@gmail.com,Skipped,No Google login
+2026-12-25,Medium,-,-,ToolMany,-,akhamza386,Skipped,Save error
+2026-12-25,Substack,-,-,ToolMany,-,toolmanycontact@gmail.com,Skipped,Sign-in error
+2026-12-25,Write.as,The Quiet Value of Boring Online Tools,-,All three,main+temp+pdf+qr+30+,No login,Skipped,IP banned
+2026-12-25,Pastebin,-,-,All three,-,No login,Skipped,Bot check
+2026-12-25,dpaste,-,-,All three,-,No login,Skipped,Bot check
+2026-12-25,SmashingApps,How to Choose Free Online Tools,-,ToolMany,-,toolmanycontact@gmail.com,Skipped,Bot check failed
+2026-12-25,StartupBlink,-,-,ToolMany,-,toolmanycontact@gmail.com,Skipped,Bot wall
+2026-12-25,F6S,-,-,ToolMany,-,toolmanycontact@gmail.com,Skipped,Bot wall
+2026-12-25,Crozdesk,-,-,ToolMany,-,toolmanycontact@gmail.com,Skipped,Phone and budget required
+2026-12-25,Softwares.com.pk,How to Compress a Photo to 20 KB,-,ToolMany,-,toolmanycontact@gmail.com,Skipped,No guest post route
